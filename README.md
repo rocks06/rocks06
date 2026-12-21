@@ -4,7 +4,7 @@
 
 I work at the intersection of artificial intelligence, product engineering, and entrepreneurship. My current focus is creating practical systems that help people work with AI in new ways—from shared workspaces for humans and autonomous agents to voice-first repair guidance for field technicians.
 
-[Portfolio](https://rocks06.github.io) · [LinkedIn](https://www.linkedin.com/in/rocco-donadon-19bb221ba/)
+[Portfolio](https://roccodonadon.com) · [LinkedIn](https://www.linkedin.com/in/rocco-donadon-19bb221ba/)
 
 ## Building now
 
